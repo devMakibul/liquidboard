@@ -1,0 +1,51 @@
+name: "Symbols"
+numberRowMode: AlwaysDisabled
+attributes:
+  shiftable: false
+  useKeySpecShortcut: false
+overrideWidths:
+  Custom1: 0.14
+  Custom2: 0.107
+rows:
+  - letters:
+      - "1"
+      - "2"
+      - "3"
+      - "4"
+      - "5"
+      - "6"
+      - "7"
+      - "8"
+      - "9"
+      - ["0", "°"]
+
+  - letters:
+      - "@"
+      - "#"
+      - {type: base, spec: "$", moreKeys: ["₹", "€", "£", "¥", "₩", "¢"]}
+      - "_"
+      - "&"
+      - ["-", "–", "—", "•"]
+      - ["+", "±"]
+      - ["(", "{", "["]
+      - [")", "}", "]"]
+      - "/"
+
+  - letters:
+      - $shift
+      - {type: base, spec: "*", moreKeys: ["†", "‡", "★"], attributes: { width: Regular }}
+      - {type: base, spec: "\"", moreKeys: ["“", "”", "„", "»", "«"], attributes: { width: Regular }}
+      - {type: base, spec: "'", moreKeys: ["’", "‘", "`"], attributes: { width: Regular }}
+      - {type: base, spec: ":", attributes: { width: Regular }}
+      - {type: base, spec: ";", attributes: { width: Regular }}
+      - {type: base, spec: "!", moreKeys: ["¡"], attributes: { width: Regular }}
+      - {type: base, spec: "?", moreKeys: ["¿"], attributes: { width: Regular }}
+      - $delete
+
+  - bottom:
+      - $alphabet
+      - {type: base, spec: ",", attributes: { width: Regular, style: Functional }}
+      - $number
+      - $space
+      - {type: base, spec: ".", moreKeys: ["…"], attributes: { width: Regular, style: Functional }}
+      - $enter

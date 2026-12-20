@@ -1,0 +1,35 @@
+name: "Phone"
+numberRowMode: AlwaysDisabled
+bottomRowWidthMode: Identical
+overrideWidths:
+  Custom1: 0.3333
+  Custom2: 0.1666
+attributes:
+  width: Custom1
+  shiftable: false
+  showPopup: false
+  moreKeyMode: OnlyExplicit
+  labelFlags:
+    followKeyLargeLetterRatio: true
+
+rows:
+  - letters:
+      - {type: base, spec: "1", hint: " "}
+      - {type: base, spec: "2", hint: "ABC"}
+      - {type: base, spec: "3", hint: "DEF"}
+
+  - letters:
+      - {type: base, spec: "4", hint: "GHI"}
+      - {type: base, spec: "5", hint: "JKL"}
+      - {type: base, spec: "6", hint: "MNO"}
+
+  - letters:
+      - {type: base, spec: "7", hint: "PQRS"}
+      - {type: base, spec: "8", hint: "TUV"}
+      - {type: base, spec: "9", hint: "WXYZ"}
+
+  - bottom:
+      - {type: base, spec: "*", hint: "+ #", moreKeys: ["+", "#", "P", "W"], attributes: { width: Custom1, style: Functional, labelFlags: {} }}
+      - {type: base, spec: "0", hint: "+", moreKeys: ["!noPanelAutoMoreKey!", "+"], attributes: { width: Custom1, style: Normal }}
+      - {type: delete, attributes: { width: Custom2, labelFlags: {} }}
+      - {type: enter, attributes: { width: Custom2 }}

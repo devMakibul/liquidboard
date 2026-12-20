@@ -1,0 +1,53 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="1280"
+    android:viewportHeight="1280">
+    <!-- Adaptive icon safe zone centered at (640, 640) with ~60% diameter (66dp of 108dp) -->
+    <group
+        android:pivotX="640"
+        android:pivotY="640"
+        android:scaleX="0.60"
+        android:scaleY="0.60">
+        <!-- Outer circular ring clipped by outer circle radius 560 -->
+        <group>
+            <clip-path android:pathData="M640,80 A560,560 0 1,1 639.99,80 Z" />
+            <!-- Outer ring stroke (r=536, strokeWidth=48) -->
+            <path
+                android:pathData="M640,104 A536,536 0 1,1 639.99,104 Z"
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="48"
+                android:fillColor="#00000000" />
+            <!-- Inner keyboard bezel arch connecting into outer circle -->
+            <path
+                android:pathData="M236,1050 L236,658 A130,130 0 0,1 366,528 L914,528 A130,130 0 0,1 1044,658 L1044,1050"
+                android:strokeColor="#FFFFFF"
+                android:strokeWidth="48"
+                android:strokeLineCap="round"
+                android:fillColor="#00000000" />
+        </group>
+
+        <!-- Row 1: 4 keys -->
+        <path android:fillColor="#FFFFFF" android:pathData="M413,607h69a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-69a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M540,607h70a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-70a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M668,607h71a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-71a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M797,607h70a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-70a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+
+        <!-- Row 2: 5 keys -->
+        <path android:fillColor="#FFFFFF" android:pathData="M370,729h25a20,20 0 0,1 20,20v28a20,20 0 0,1 -20,20h-25a20,20 0 0,1 -20,-20v-28a20,20 0 0,1 20,-20z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M476,729h70a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-70a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M604,729h71a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-71a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M732,729h71a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-71a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M883,729h25a20,20 0 0,1 20,20v28a20,20 0 0,1 -20,20h-25a20,20 0 0,1 -20,-20v-28a20,20 0 0,1 20,-20z" />
+
+        <!-- Row 3: 5 keys -->
+        <path android:fillColor="#FFFFFF" android:pathData="M348,852h70a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-70a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M476,852h70a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-70a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M604,852h71a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-71a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M732,852h71a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-71a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M861,852h70a21,21 0 0,1 21,21v26a21,21 0 0,1 -21,21h-70a21,21 0 0,1 -21,-21v-26a21,21 0 0,1 21,-21z" />
+
+        <!-- Spacebar -->
+        <path android:fillColor="#FFFFFF" android:pathData="M454,968h372a33,33 0 0,1 33,33v1a33,33 0 0,1 -33,33h-372a33,33 0 0,1 -33,-33v-1a33,33 0 0,1 33,-33z" />
+    </group>
+</vector>

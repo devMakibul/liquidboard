@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Application name for the dev version of keyboard. -->
+    <string name="english_ime_name">LiquidBoard</string>
+
+    <!-- Name of Android spell checker service. -->
+    <string name="spell_checker_service_name">LiquidBoard Spell Checker</string>
+
+    <!-- Title for Android Keyboard settings screen. -->
+    <string name="english_ime_settings">LiquidBoard Settings</string>
+
+    <!-- Title for the spell checking service settings screen. -->
+    <string name="android_spell_checker_settings">LiquidBoard Spell Checker Settings</string>
+</resources>

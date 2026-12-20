@@ -1,0 +1,51 @@
+name: "Assamese Symbols (Shift)"
+numberRowMode: AlwaysDisabled
+attributes:
+  shiftable: false
+  useKeySpecShortcut: false
+overrideWidths:
+  Custom1: 0.14
+  Custom2: 0.12
+rows:
+  - letters:
+      - "["
+      - "]"
+      - "{"
+      - "}"
+      - "#"
+      - {type: base, spec: "%", moreKeys: ["‰"]}
+      - "^"
+      - {type: base, spec: "*", moreKeys: ["†", "‡", "★"]}
+      - ["+", "±"]
+      - ["=", "≈", "≠"]
+
+  - letters:
+      - "_"
+      - "\\"
+      - "|"
+      - "~"
+      - "<"
+      - ">"
+      - {type: base, spec: "$", moreKeys: ["₹", "\u09F3", "€", "£", "¥", "₩", "¢"]}
+      - "£"
+      - "&"
+      - ["•", "°"]
+
+  - letters:
+      - {type: base, spec: "\u09E7\u09E8\u09E9|!code/key_shift", attributes: { width: Custom1, style: Functional, showPopup: false, moreKeyMode: OnlyExplicit }}
+      - {type: base, spec: "\u0964", attributes: { width: Custom2 }}
+      - {type: base, spec: "\u0965", attributes: { width: Custom2 }}
+      - {type: base, spec: ".", attributes: { width: Custom2 }}
+      - {type: base, spec: ":", attributes: { width: Custom2 }}
+      - {type: base, spec: ";", attributes: { width: Custom2 }}
+      - {type: base, spec: "'", moreKeys: ["’", "‘", "`"], attributes: { width: Custom2 }}
+      - {type: delete, attributes: { width: Custom1 }}
+
+  - bottom:
+      - {type: base, spec: "\u0985\u0986\u0995|!code/key_switch_alpha_symbol", attributes: { width: Custom1, style: Functional, showPopup: false, moreKeyMode: OnlyExplicit }}
+      - {type: base, spec: ",", attributes: { width: Regular, style: Functional }}
+      - $number
+      - $space
+      - {type: base, spec: ".", moreKeys: ["\u0964", "…"], attributes: { width: Regular, style: Functional }}
+      - $enter
+

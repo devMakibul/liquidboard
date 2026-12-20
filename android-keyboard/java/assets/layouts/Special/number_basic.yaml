@@ -1,0 +1,35 @@
+name: "Number (Basic)"
+numberRowMode: AlwaysDisabled
+bottomRowWidthMode: Identical
+overrideWidths:
+  Custom1: 0.3333
+  Custom2: 0.1666
+attributes:
+  width: Custom1
+  shiftable: false
+  showPopup: false
+  moreKeyMode: OnlyExplicit
+  labelFlags:
+    followKeyLargeLetterRatio: true
+
+rows:
+  - letters:
+      - {type: base, spec: "1"}
+      - {type: base, spec: "2"}
+      - {type: base, spec: "3"}
+
+  - letters:
+      - {type: base, spec: "4"}
+      - {type: base, spec: "5"}
+      - {type: base, spec: "6"}
+
+  - letters:
+      - {type: base, spec: "7"}
+      - {type: base, spec: "8"}
+      - {type: base, spec: "9"}
+
+  - bottom:
+      - {type: numpad_left, attributes: { width: Custom1 }}
+      - {type: base, spec: "0", moreKeys: ["!noPanelAutoMoreKey!", "+"], attributes: { width: Custom1, style: Normal }}
+      - {type: delete, attributes: { width: Custom2, labelFlags: {} }}
+      - {type: enter, attributes: { width: Custom2 }}

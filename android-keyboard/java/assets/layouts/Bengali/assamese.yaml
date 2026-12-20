@@ -1,0 +1,58 @@
+name: Assamese
+languages: as
+autoShift: false
+minimumFunctionalKeyWidth: 0.0
+layoutSetOverrides:
+  symbols: "assamese_symbols"
+  symbolsShifted: "assamese_symbols_shift"
+attributes:
+  moreKeyMode: OnlyExplicit
+  useKeySpecShortcut: false
+rows:
+  # Row 1 (11 keys):
+  # Normal : ◌ৌ  ◌ৈ  ◌া  ◌ী  ◌ূ  ব  হ  গ  দ  জ  ড
+  # Shifted: ঔ   ঐ   আ   ঈ   ঊ   ভ  ঙ  ঘ  ধ  ঝ  ঢ
+  - letters:
+      - {type: case, normal: "\u25CC\u09CC|\u09CC", shifted: "\u0994"}
+      - {type: case, normal: "\u25CC\u09C8|\u09C8", shifted: "\u0990"}
+      - {type: case, normal: "\u25CC\u09BE|\u09BE", shifted: "\u0986"}
+      - {type: case, normal: "\u25CC\u09C0|\u09C0", shifted: "\u0988"}
+      - {type: case, normal: "\u25CC\u09C2|\u09C2", shifted: "\u098A"}
+      - {type: case, normal: "\u09AC", shifted: "\u09AD"}
+      - {type: case, normal: "\u09B9", shifted: "\u0999"}
+      - {type: case, normal: "\u0997", shifted: "\u0998"}
+      - {type: case, normal: "\u09A6", shifted: "\u09A7"}
+      - {type: case, normal: "\u099C", shifted: "\u099D"}
+      - {type: case, normal: "\u09A1", shifted: "\u09A2"}
+
+  # Row 2 (11 keys):
+  # Normal : ◌ো  ◌ে  ◌্  ◌ি  ◌ু  প  ৰ  ক  ত  চ  ট
+  # Shifted: ও   এ   অ   ই   উ   ফ  ◌ৃ  খ  থ  ছ  ঠ
+  - letters:
+      - {type: case, normal: "\u25CC\u09CB|\u09CB", shifted: "\u0993"}
+      - {type: case, normal: "\u25CC\u09C7|\u09C7", shifted: "\u098F"}
+      - {type: case, normal: "\u25CC\u09CD|\u09CD", shifted: "\u0985"}
+      - {type: case, normal: "\u25CC\u09BF|\u09BF", shifted: "\u0987"}
+      - {type: case, normal: "\u25CC\u09C1|\u09C1", shifted: "\u0989"}
+      - {type: case, normal: "\u09AA", shifted: "\u09AB"}
+      - {type: case, normal: "\u09F0", shifted: "\u25CC\u09C3|\u09C3"}
+      - {type: case, normal: "\u0995", shifted: "\u0996"}
+      - {type: case, normal: "\u09A4", shifted: "\u09A5"}
+      - {type: case, normal: "\u099A", shifted: "\u099B"}
+      - {type: case, normal: "\u099F", shifted: "\u09A0"}
+
+  # Row 3 ($shift + 9 letters + $delete = 11 keys):
+  # Normal : $shift  ◌ং  ম   ন   ৱ  ল   স  শ   য   ◌্য  $delete
+  # Shifted: $shift  ◌ঁ  জ্ঞ  ণ   ঋ  ক্ষ  ষ  শ্ৰ  য়   ৎ   $delete
+  - letters:
+      - $shift
+      - {type: case, normal: "\u25CC\u0982|\u0982", shifted: "\u25CC\u0981|\u0981"}
+      - {type: case, normal: "\u09AE", shifted: "\u099C\u09CD\u099E|\u099C\u09CD\u099E"}
+      - {type: case, normal: "\u09A8", shifted: "\u09A3"}
+      - {type: case, normal: "\u09F1", shifted: "\u098B"}
+      - {type: case, normal: "\u09B2", shifted: "\u0995\u09CD\u09B7|\u0995\u09CD\u09B7"}
+      - {type: case, normal: "\u09B8", shifted: "\u09B7"}
+      - {type: case, normal: "\u09B6", shifted: "\u09B6\u09CD\u09F0|\u09B6\u09CD\u09F0"}
+      - {type: case, normal: "\u09AF", shifted: "\u09DF"}
+      - {type: case, normal: "\u25CC\u09CD\u09AF|\u09CD\u09AF", shifted: "\u09CE"}
+      - $delete

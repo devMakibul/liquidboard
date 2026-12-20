@@ -1,0 +1,24 @@
+# Local reference files (excluded from repository)
+/screenshots/
+/screenshots2/
+/design.md
+
+# Gradle / Android / NDK / Kotlin build artifacts
+**/build/
+**/.cxx/
+**/.gradle/
+**/.kotlin/
+**/.externalNativeBuild/
+android-keyboard/.idea/
+android-keyboard/LatinIME.iml
+
+# Local machine & signing secrets
+android-keyboard/local.properties
+android-keyboard/crashreporting.properties
+android-keyboard/keystore.properties
+android-keyboard/key.jks
+
+# Generated build outputs
+android-keyboard/java/res/raw/mozc.data
+android-keyboard/java/src/org/futo/inputmethod/keyboard/internal/KeyboardTextsTable.java
+android-keyboard/atl/
