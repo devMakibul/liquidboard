@@ -13,13 +13,13 @@
   <a href="https://t.me/liquidboard">Discussions (Telegram)</a>
 </p>
 
-> LiquidBoard is a **modified version of FUTO Keyboard**. It is not
-> made, endorsed or supported by FUTO. Free, non-commercial project.
-> License: [FUTO Source First License 1.1-kb](LICENSE.md)
-
 <p align="center">
   <img src="assets/images/preview.jpg" width="480" alt="LiquidBoard Light Mode and Dark Mode Preview" />
 </p>
+
+> LiquidBoard is a **modified version of FUTO Keyboard**. It is not
+> made, endorsed or supported by FUTO. Free, non-commercial project.
+> License: [FUTO Source First License 1.1-kb](LICENSE.md)
 
 ## Overview
 
