@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/images/preview.jpg" width="480" alt="LiquidBoard Light Mode and Dark Mode Preview" />
+  <img src="assets/images/preview.png" width="480" alt="LiquidBoard Light Mode and Dark Mode Preview" />
 </p>
 
 > LiquidBoard is a **modified version of FUTO Keyboard**. It is not
