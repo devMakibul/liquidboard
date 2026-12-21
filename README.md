@@ -13,6 +13,10 @@
   <a href="https://t.me/liquidboard">Discussions (Telegram)</a>
 </p>
 
+> LiquidBoard is a **modified version of FUTO Keyboard**. It is not
+> made, endorsed or supported by FUTO. Free, non-commercial project.
+> License: [FUTO Source First License 1.1-kb](LICENSE.md)
+
 <p align="center">
   <img src="assets/images/preview.jpg" width="480" alt="LiquidBoard Light Mode and Dark Mode Preview" />
 </p>
@@ -61,4 +65,4 @@ Generated `stableRelease` APKs are output to `android-keyboard/build/outputs/apk
 
 LiquidBoard is a personal fork based on **FUTO Keyboard** (`org.futo.inputmethod.latin`), originally forked from Android's **LatinIME**.
 
-The underlying FUTO Keyboard codebase is licensed under the **[FUTO Source First License 1.1](android-keyboard/LICENSE.md)**. Upstream license, notices ([NOTICE](android-keyboard/NOTICE)), and upstream attribution screens (Credits, Help & Feedback, and Payment under Settings > Others) are preserved in accordance with the license terms.
+The underlying FUTO Keyboard codebase is licensed under the **[FUTO Source First License 1.1-kb](LICENSE.md)**. Upstream license, notices ([NOTICE](android-keyboard/NOTICE)), and upstream attribution screens (Credits, Help & Feedback, and Payment under Settings > Others) are preserved in accordance with the license terms.
