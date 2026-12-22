@@ -467,7 +467,7 @@ object SettingsExporter {
         val date = Date()
         val formatter = SimpleDateFormat("yyyy-MM-dd_HH-mm-ss", context.resources.configuration.locale)
         val formattedDate = formatter.format(date)
-        val defaultFileName = "FUTOKeyboardSettings_${formattedDate}.backup"
+        val defaultFileName = "LiquidBoardSettings_${formattedDate}.backup"
         val intent = Intent(Intent.ACTION_CREATE_DOCUMENT).apply {
             addCategory(Intent.CATEGORY_OPENABLE)
             type = "application/octet-stream"
